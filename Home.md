@@ -1,1 +1,4 @@
-Welcome to the Angular-Interview-Questions wiki!
+1. [What is Angular Framework?](https://github.com/PrasanthReddy-Chittapu6683/Angular-Interview-Questions/wiki/Angular-Top-100-Interview-Questions#1-what-is-angular-framework)
+1. [What is the difference between AngularJS and Angular?](https://github.com/PrasanthReddy-Chittapu6683/Angular-Interview-Questions/wiki/Angular-Top-100-Interview-Questions#2-what-is-the-difference-between-angularjs-and-angular)
+1. [What is TypeScript?](https://github.com/PrasanthReddy-Chittapu6683/Angular-Interview-Questions/wiki/Angular-Top-100-Interview-Questions#3-what-is-typescript)
+[Write a pictorial diagram of Angular architecture?](https://github.com/PrasanthReddy-Chittapu6683/Angular-Interview-Questions/wiki/Angular-Top-100-Interview-Questions#4-Write-a-pictorial-diagram-of-Angular-architecture?)
